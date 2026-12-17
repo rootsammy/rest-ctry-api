@@ -5,8 +5,11 @@
     --white: hsl(0, 100%, 100%);
 }
 
-/* - Blue 900 (Dark Mode Elements): hsl(209, 23%, 22%)
-- Blue 950 (Dark Mode Background): hsl(207, 26%, 17%) */
+.dark-mode {
+    --text: hsl(209, 23%, 22%);
+    --bg: hsl(207, 26%, 17%);
+}
+
 
 @font-face {
     font-family: "Nunito";
@@ -45,4 +48,71 @@
     background-color: hsla(0, 0%, 55%, 0.271);
     padding: 10px;
     border-radius: 8px;
+}
+
+.main-content {
+    padding: 15px 20px;
+    background: rgba(220, 220, 220, 0.633);
+    place-items: center;
+}
+
+.main-content .head {
+    display: flex;
+    justify-content: space-between;
+    width: 1165px;
+}
+
+.search-bar {
+    display: flex;
+    align-items: center;
+    background-color: var(--bg);
+    padding: 5px;
+    border-radius: 5px;
+    gap: 5px;
+}
+
+.search-bar input {
+    border: none;
+    outline: none;
+}
+
+.head select {
+    border: none;
+    outline: none;
+    background-color: var(--bg);
+    padding: 5px;
+    border-radius: 5px;
+}
+
+.ctry-div {
+    display: grid;
+    grid-template-columns: repeat(4,280px);
+    margin-top: 50px;
+    gap: 20px;
+}
+
+.ctry-div .card {
+    background-color: var(--white);
+    margin-bottom: 15px;
+}
+
+.ctry-div .card img {
+    width: 100%;
+}
+
+.ctry-div .card .card-body {
+    padding: 3px 18px;
+}
+
+.card .card-body .title {
+    font-weight: bold;
+    font-size: 20px;
+}
+
+.card .card-body span {
+    font-weight: bold;
+}
+
+body{
+    color: var(--text) !important;
 }
