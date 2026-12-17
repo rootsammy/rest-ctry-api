@@ -125,3 +125,19 @@ body {
     color: var(--text);
     background-color: var(--bg);
 }
+
+@media (max-width: 575px) {
+    body {
+        max-width: 500px;
+    }
+    .ctry-div {
+        grid-template-columns: 1fr;
+        width: 300px;
+        padding: 8px;
+    }
+    .main-content .head {
+        flex-direction: column;
+        width: 80%;
+        gap: 10px;
+    }
+}
