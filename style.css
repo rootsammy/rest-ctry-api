@@ -1,0 +1,48 @@
+:root {
+    --text: hsl(200, 15%, 8%);
+    --input: hsl(0, 0%, 50%);
+    --bg: hsl(0, 0%, 99%);
+    --white: hsl(0, 100%, 100%);
+}
+
+/* - Blue 900 (Dark Mode Elements): hsl(209, 23%, 22%)
+- Blue 950 (Dark Mode Background): hsl(207, 26%, 17%) */
+
+@font-face {
+    font-family: "Nunito";
+    src: url("./Nunito-VariableFont_wght.ttf");
+}
+
+* {
+    font-family: "Nunito", sans-serif;
+}
+
+.main-container {
+    /* margin: 5px 30px; */
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header > p {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.header .btns button {
+    border: none;
+    background: transparent;
+}
+
+.header .btns #darkBtn {
+    display: none;
+}
+
+.header .btns button:hover {
+    background-color: hsla(0, 0%, 55%, 0.271);
+    padding: 10px;
+    border-radius: 8px;
+}
